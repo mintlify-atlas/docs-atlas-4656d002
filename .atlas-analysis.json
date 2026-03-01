@@ -1,0 +1,219 @@
+{
+  "projectType": "api-service",
+  "projectName": "New API",
+  "projectDescription": "A unified AI model hub for aggregation and distribution with cross-format conversion support",
+  "theme": "aspen",
+  "primaryColor": "#5B5FED",
+  "lightColor": "#8B8FF5",
+  "darkColor": "#4144C2",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/channels",
+              "concepts/tokens",
+              "concepts/model-routing",
+              "concepts/format-conversion"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/environment-variables",
+              "configuration/database-setup",
+              "configuration/redis-cache",
+              "configuration/multi-node-deployment"
+            ]
+          },
+          {
+            "group": "User Management",
+            "pages": [
+              "user-management/authentication",
+              "user-management/oauth-providers",
+              "user-management/passkeys",
+              "user-management/roles-permissions"
+            ]
+          },
+          {
+            "group": "Channel Management",
+            "pages": [
+              "channels/overview",
+              "channels/adding-channels",
+              "channels/testing-channels",
+              "channels/load-balancing",
+              "channels/supported-providers"
+            ]
+          },
+          {
+            "group": "Billing & Pricing",
+            "pages": [
+              "billing/overview",
+              "billing/model-pricing",
+              "billing/payment-integration",
+              "billing/subscriptions",
+              "billing/quota-management"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker",
+              "deployment/docker-compose",
+              "deployment/kubernetes",
+              "deployment/production-checklist"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/rate-limits",
+              "api/errors"
+            ]
+          },
+          {
+            "group": "Chat & Completions",
+            "pages": [
+              "api/chat/completions",
+              "api/chat/responses",
+              "api/chat/realtime"
+            ]
+          },
+          {
+            "group": "Claude API",
+            "pages": [
+              "api/claude/messages"
+            ]
+          },
+          {
+            "group": "Gemini API",
+            "pages": [
+              "api/gemini/generate-content"
+            ]
+          },
+          {
+            "group": "Images",
+            "pages": [
+              "api/images/generations",
+              "api/images/edits"
+            ]
+          },
+          {
+            "group": "Audio",
+            "pages": [
+              "api/audio/transcriptions",
+              "api/audio/translations",
+              "api/audio/speech"
+            ]
+          },
+          {
+            "group": "Embeddings",
+            "pages": [
+              "api/embeddings/create"
+            ]
+          },
+          {
+            "group": "Rerank",
+            "pages": [
+              "api/rerank/create"
+            ]
+          },
+          {
+            "group": "Models",
+            "pages": [
+              "api/models/list",
+              "api/models/retrieve"
+            ]
+          },
+          {
+            "group": "Admin API",
+            "pages": [
+              "api/admin/channels",
+              "api/admin/tokens",
+              "api/admin/users",
+              "api/admin/logs"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Providers",
+        "groups": [
+          {
+            "group": "Supported Providers",
+            "pages": [
+              "providers/overview",
+              "providers/openai",
+              "providers/anthropic",
+              "providers/google",
+              "providers/aws-bedrock",
+              "providers/azure",
+              "providers/cohere",
+              "providers/deepseek",
+              "providers/mistral",
+              "providers/perplexity",
+              "providers/ollama",
+              "providers/custom"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Unified API gateway for 40+ AI providers (OpenAI, Claude, Gemini, AWS Bedrock, Azure, etc.)",
+    "Cross-format API conversion (OpenAI ↔ Claude ↔ Gemini)",
+    "Multi-language support (English, Chinese, French, Japanese, Vietnamese)",
+    "Complete user management with OAuth, WebAuthn/Passkeys, and 2FA",
+    "Token-based authentication with fine-grained permissions and rate limiting",
+    "Channel management with load balancing, failover, and weighted routing",
+    "Flexible billing with pay-per-use pricing and subscription plans",
+    "Real-time API support including OpenAI Realtime API",
+    "Rerank model support (Cohere, Jina)",
+    "Admin dashboard with analytics and monitoring",
+    "Multi-database support (SQLite, MySQL, PostgreSQL)",
+    "Redis caching for high performance",
+    "Docker and Kubernetes deployment ready"
+  ],
+  "publicApiSurface": [
+    "POST /v1/chat/completions - OpenAI-compatible chat completions",
+    "POST /v1/completions - Text completions",
+    "POST /v1/responses - OpenAI Responses format",
+    "POST /v1/messages - Claude Messages API",
+    "POST /v1beta/models/{model}:generateContent - Gemini API",
+    "GET /v1/realtime - OpenAI Realtime API (WebSocket)",
+    "POST /v1/images/generations - Image generation",
+    "POST /v1/audio/transcriptions - Audio transcription",
+    "POST /v1/audio/speech - Text-to-speech",
+    "POST /v1/embeddings - Text embeddings",
+    "POST /v1/rerank - Document reranking",
+    "GET /v1/models - List available models",
+    "GET /v1/models/{model} - Get model details",
+    "POST /api/user/login - User authentication",
+    "POST /api/user/register - User registration",
+    "GET /api/token - Token management",
+    "GET /api/channel - Channel management (admin)",
+    "GET /api/log - Usage logs and statistics",
+    "POST /mj/submit/* - Midjourney proxy endpoints",
+    "POST /suno/submit/* - Suno API endpoints"
+  ]
+}
